@@ -4,6 +4,10 @@ A small desk robot companion built by a beginner in electronics. A 1.3" OLED sho
 
 Work in progress. See the status list below for what has been tested on real hardware.
 
+![ESP32 showing a smiling face, then awake eyes, on the OLED](images/esp32-faces.gif)
+
+![Arduino UNO OLED robot face](images/arduino-oled-face.jpg)
+
 ## Parts
 
 - Arduino UNO (tested on COM4)
